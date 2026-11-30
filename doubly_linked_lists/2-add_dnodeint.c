@@ -1,6 +1,6 @@
-#include "lists.h"
 #include <stdlib.h>
 #include <string.h>
+#include "lists.h"
 
 /**
  * add_dnodeint - Adds a new node at the beginning of a dlistint_t list.
