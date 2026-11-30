@@ -12,19 +12,19 @@
 
 size_t dlistint_len(const dlistint_t *h)
 {
-    size_t count_n = 0;
+	size_t count_n = 0;
 
-    if (h == NULL)
-    {
-        return (0);
-    }
+	if (h == NULL)
+	{
+		return (0);
+	}
 
-    while (h != NULL)
-    {
+	while (h != NULL)
+	{
 
-        count_n++;
-        h = h->next;
-    }
+		count_n++;
+		h = h->next;
+	}
 
-    return (count_n);
+	return (count_n);
 }
